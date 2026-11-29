@@ -351,13 +351,10 @@ a {
 .app-banner::before {
   content: "";
   position: absolute;
-  width: 140%;
-  height: 140%;
-  left: -20%;
-  top: -20%;
+  inset: 0;
   background-image: url("../images_start_here/aerial-wiew-kelingking-beach-nusa-penida-island-bali-indonesia.jpg");
   background-size: cover;
-  background-position: center;
+  background-position: center 50%;
   transform: rotate(180deg);
   pointer-events: none;
   z-index: 0;
@@ -387,12 +384,12 @@ a {
 
 .app-banner__mockup {
   position: absolute;
-  right: 56px;
+  right: 10px;
   top: 50%;
-  width: 600px;
+  width: 720px;
   max-width: none;
   height: auto;
-  transform: translateY(-24%) rotate(-14deg);
+  transform: translateY(-43%) rotate(-14deg);
   opacity: 0.96;
   mix-blend-mode: normal;
   pointer-events: none;

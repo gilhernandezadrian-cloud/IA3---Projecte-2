@@ -126,7 +126,7 @@ a {
   position: relative;
   min-height: 460px;
   border-radius: var(--radius-xl);
-  background-image: linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.35)), url("../images_start_here/downtown-sydney-skyline-australia-from-top-view-twillight.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.35)), url("../images_start_here/sydney-harbor-front.jpg");
   background-size: cover;
   background-position: center;
   display: flex;
